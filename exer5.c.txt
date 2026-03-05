@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+int main () {
+    char letraa = 'A';
+    char letrab = 'B';
+    char letrac = 'C';
+    char letrad = 'D';
+    char letrae = 'E';
+    char letraf = 'F';
+    char letrag = 'G';
+    char letrah = 'H';
+    char letrai = 'I';
+    char letraj = 'J';
+    char letrak = 'K';
+    char letral = 'L';
+    char letram = 'M';
+    char letran = 'N';
+    char letrao = 'O';
+    char letrap = 'P';
+    char letraq = 'Q';
+    char letrar = 'R';
+    char letras = 'S';
+    char letrat = 'T';
+    char letrau = 'U';
+    char letrav = 'V';
+    char letraw = 'W';
+    char letrax = 'X';
+    char letray = 'Y';
+    char letraz = 'Z';
+    
+    printf ("Letra %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c", letraa, letrab, letrac, letrad, letrae, letraf, letrag, letrah, letrai, letraj, letrak, letral, letram, letran, letrao, letrap, letraq, letrar, letras, letrat, letrau, letrav, letraw, letrax, letray, letraz);
+    return 0;
+}

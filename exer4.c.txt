@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main() {
+    float dolar = 5.22;
+    float dinheiro = 50.00;
+    float quantidade = dinheiro / dolar;
+    
+    printf("é possivel comprar %.2f dólares\n", quantidade);
+
+    return 0;
+}
